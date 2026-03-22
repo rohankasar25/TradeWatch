@@ -106,6 +106,10 @@ flutter run
 
 ---
 
+## 🎥 Demo Video
+
+[Click here to watch the demo](https://drive.google.com/file/d/1G-zhFzYvrYIyguxjHXtj_z8QHSV8LDrw/view?usp=drive_link)
+
 ## 👨‍💻 Author
 
 Rohan
